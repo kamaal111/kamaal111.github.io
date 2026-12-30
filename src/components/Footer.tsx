@@ -2,7 +2,7 @@ import React from 'react';
 
 import config from '../config';
 
-function Footer(): JSX.Element {
+function Footer(): React.JSX.Element {
   return (
     <footer>
       <div>

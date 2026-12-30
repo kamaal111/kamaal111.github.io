@@ -1,8 +1,10 @@
+@use 'sass:color';
+
 @mixin primary-color($property, $scheme, $darkness: 0%) {
   @if $scheme == dark {
-    #{$property}: darken(#f2fafa, $darkness);
+    #{$property}: color.adjust(#f2fafa, $lightness: -$darkness, $space: hsl);
   } @else {
-    #{$property}: darken(#2c3e50, $darkness);
+    #{$property}: color.adjust(#2c3e50, $lightness: -$darkness, $space: hsl);
   }
 }
 
@@ -32,8 +34,8 @@
 
 @mixin accent-color($property, $scheme, $darkness: 0%) {
   @if $scheme == dark {
-    #{$property}: darken(#6dff38, $darkness);
+    #{$property}: color.adjust(#6dff38, $lightness: -$darkness, $space: hsl);
   } @else {
-    #{$property}: darken(#2dd551, $darkness);
+    #{$property}: color.adjust(#2dd551, $lightness: -$darkness, $space: hsl);
   }
 }

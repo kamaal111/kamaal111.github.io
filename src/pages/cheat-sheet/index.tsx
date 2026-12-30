@@ -2,7 +2,7 @@ import * as React from 'react';
 
 import List from '../../components/Layouts/List';
 
-function CheatSheet(): JSX.Element {
+function CheatSheet(): React.JSX.Element {
   return (
     <List
       title="Cheat Sheet"

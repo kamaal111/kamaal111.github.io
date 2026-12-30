@@ -1,7 +1,7 @@
 @use 'theme';
 @use 'constants/colors';
 
-@import 'constants/sizes';
+@use 'constants/sizes' as *;
 
 html,
 body {
