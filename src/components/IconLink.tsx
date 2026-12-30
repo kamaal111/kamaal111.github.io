@@ -7,7 +7,7 @@ interface Props {
   url: string;
 }
 
-function IconLink({ name, url }: Props): JSX.Element {
+function IconLink({ name, url }: Props): React.JSX.Element {
   return (
     <a
       className="icon-link"

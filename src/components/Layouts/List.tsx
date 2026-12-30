@@ -18,7 +18,7 @@ interface Props {
   configuration?: Configuration;
 }
 
-function List({ title, contentKey, configuration }: Props): JSX.Element {
+function List({ title, contentKey, configuration }: Props): React.JSX.Element {
   const sortedContent = (routing[contentKey] as ContentConfiguration[])
     .filter(({ routesPath, externalLink, draft }) => {
       if (process.env.NODE_ENV !== 'development' && draft) {
@@ -44,8 +44,8 @@ function List({ title, contentKey, configuration }: Props): JSX.Element {
             date,
             hasExternalLink
           }) => {
-            // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
-            const link = routesPath ?? externalLink!;
+            const link = routesPath ?? externalLink;
+            if (!link) return null;
 
             return (
               <List.Item

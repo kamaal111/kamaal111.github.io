@@ -1,72 +1,59 @@
 name: CI
 on:
   push:
-    branches:
-      - '*'
+    branches-ignore: [gh-pages]
+  pull_request:
+
+permissions:
+  contents: read
+
 concurrency:
-  group: ${{ github.ref }}
+  group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
+
 jobs:
   quality:
-    name: Quality
-    timeout-minutes: 5
-    runs-on: ubuntu-20.04
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
     steps:
-      - name: Git - Checkout
-        uses: actions/checkout@v3
-
-      - uses: actions/setup-node@v3
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          node-version: 20
+          persist-credentials: false
 
-      - name: Create NPMRC
-        run: echo "//npm.pkg.github.com/:_authToken=${{ secrets.GITHUB_TOKEN }}" >> ~/.npmrc
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
 
-      - name: Install node modules
-        run: yarn
+      - run: npm install --global yarn@1.22.22
+      - run: yarn install --frozen-lockfile
+      - run: yarn check:site
 
-      - name: Lint
-        run: yarn lint
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        with:
+          name: site
+          path: out/
+          include-hidden-files: true
+          if-no-files-found: error
 
   deploy:
-    name: Deploy
-    timeout-minutes: 15
-    runs-on: ubuntu-20.04
-    needs: [quality]
-    if: github.ref == 'refs/heads/main'
+    needs: quality
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
     steps:
-      - name: Git - Checkout
-        uses: actions/checkout@v3
-
-      - uses: actions/setup-node@v3
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          node-version: 20
+          persist-credentials: false
 
-      - name: Create NPMRC
-        run: echo "//npm.pkg.github.com/:_authToken=${{ secrets.GITHUB_TOKEN }}" >> ~/.npmrc
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: site
+          path: out
 
-      - name: Install node modules
-        run: yarn
-
-      - name: Build project
-        run: |
-          node "scripts/metadata.js"
-
-          yarn build
-          npx next export
-          mkdir out/.well-known
-          touch out/.nojekyll
-          touch out/_next/.nojekyll
-          touch out/_next/static/css/.nojekyll
-
-      - name: Make CNAME
-        run: node scripts/deploy/cname.js
-
-      - name: Make app site association
-        run: node scripts/deploy/appleAppSiteAssociation.js
-
-      - name: Deploy 🚀
-        uses: JamesIves/github-pages-deploy-action@v4.2.5
+      - uses: JamesIves/github-pages-deploy-action@fa24774553152dd7873cd16ebd8d959b010c5445 # v4.9.0
         with:
           branch: gh-pages
           folder: out

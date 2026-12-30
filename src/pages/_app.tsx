@@ -6,13 +6,8 @@ import '../../styles/dracula.css';
 import React from 'react';
 import type { AppProps } from 'next/app';
 
-function MyApp({ Component, pageProps }: AppProps): JSX.Element {
-  return (
-    <>
-      {/* eslint-disable-next-line react/jsx-props-no-spreading */}
-      <Component {...pageProps} />
-    </>
-  );
+function MyApp({ Component, pageProps }: AppProps): React.JSX.Element {
+  return <Component {...pageProps} />;
 }
 
 export default MyApp;

@@ -5,11 +5,11 @@ import Head from '../Head';
 import Header from '../Header';
 
 interface Props {
-  children?: JSX.Element | JSX.Element[];
+  children?: React.JSX.Element | React.JSX.Element[];
   title?: string;
 }
 
-function Page({ children, title }: Props): JSX.Element {
+function Page({ children, title }: Props): React.JSX.Element {
   return (
     <>
       <Head />

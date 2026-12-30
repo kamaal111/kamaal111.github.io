@@ -45,4 +45,4 @@ const exportAppleAppSiteAssociationFile = async () => {
   );
 };
 
-exportAppleAppSiteAssociationFile();
+await exportAppleAppSiteAssociationFile();

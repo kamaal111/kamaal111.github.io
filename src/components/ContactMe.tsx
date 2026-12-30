@@ -6,7 +6,7 @@ interface ContactMeProps {
   from: string;
 }
 
-function ContactMe({ from }: ContactMeProps): JSX.Element {
+function ContactMe({ from }: ContactMeProps): React.JSX.Element {
   return (
     <>
       <h2>Contact Me</h2>

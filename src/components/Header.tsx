@@ -8,7 +8,7 @@ import Divider from './Divider';
 import config from '../config';
 import useMediaQuery from '../hooks/useMediaQuery';
 
-function Header(): JSX.Element {
+function Header(): React.JSX.Element {
   const [dropDownMenuItemsAreVisible, setDropDownMenuItemsAreVisible] =
     React.useState(false);
 

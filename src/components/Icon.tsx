@@ -4,7 +4,7 @@ interface Props {
   name: string;
 }
 
-function Icon({ name }: Props): JSX.Element {
+function Icon({ name }: Props): React.JSX.Element {
   return <i className={name} />;
 }
 

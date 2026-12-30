@@ -8,9 +8,7 @@ interface Props {
   enabled?: boolean;
 }
 
-type ChildrenElements = Array<string | { props?: { children?: string } }>;
-
-function CopyableCode({ children, enabled = true }: Props): JSX.Element {
+function CopyableCode({ children, enabled = true }: Props): React.JSX.Element {
   if (!enabled) return children;
 
   return (
@@ -20,11 +18,8 @@ function CopyableCode({ children, enabled = true }: Props): JSX.Element {
         aria-label="Copy button"
         className="copy-button"
         onClick={(event) => {
-          void (async () => {
-            event.preventDefault();
-
-            await onClick(children);
-          })();
+          const code = event.currentTarget.parentElement?.querySelector('code');
+          if (code) void navigator.clipboard.writeText(code.textContent);
         }}
       >
         <Icon name={classnames('fa', 'fa-2x', 'fa-clipboard', 'copy-icon')} />
@@ -32,32 +27,6 @@ function CopyableCode({ children, enabled = true }: Props): JSX.Element {
       {children}
     </div>
   );
-}
-
-async function onClick(children: React.ReactElement): Promise<void> {
-  const childrenElements: ChildrenElements | string | undefined =
-    children.props?.children?.props?.children;
-
-  if (childrenElements == null) {
-    return;
-  }
-
-  let textChildren: string;
-  if (typeof childrenElements === 'string') {
-    textChildren = childrenElements;
-  } else {
-    textChildren = childrenElements
-      .map((child) => {
-        if (typeof child === 'string') {
-          return child;
-        }
-
-        return child?.props?.children ?? '';
-      })
-      .join('');
-  }
-
-  await navigator.clipboard.writeText(textChildren);
 }
 
 export default CopyableCode;

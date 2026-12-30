@@ -6,7 +6,7 @@ import config from '../../config';
 
 const IMAGE_PATH = 'images/avatar.jpg';
 
-function HomeContent(): JSX.Element {
+function HomeContent(): React.JSX.Element {
   return (
     <div className={'home-content'}>
       <img

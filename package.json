@@ -9,45 +9,48 @@
   "author": "Kamaal Farah <kamaal111>",
   "license": "MIT",
   "scripts": {
-    "dev": "yarn build:metadata && next dev",
-    "build": "yarn build:metadata && next build",
-    "start": "next start -p 8080",
-    "lint": "next lint",
+    "dev": "yarn build:metadata && next dev --webpack",
+    "build": "yarn build:metadata && next build --webpack && node scripts/deploy/prepare.js",
+    "start": "serve out -l 8080",
+    "lint": "eslint src",
     "deploy": "sh scripts/deploy/run.sh",
-    "build:metadata": "node scripts/metadata.js"
+    "build:metadata": "node scripts/metadata.js",
+    "typecheck": "next typegen && tsc --noEmit",
+    "check:site": "yarn lint && yarn typecheck && yarn build"
   },
   "engines": {
-    "node": ">=20.0.0 <22.0.0"
+    "node": "26.x"
   },
   "dependencies": {
-    "@mdx-js/loader": "^2",
-    "@mdx-js/react": "^2",
-    "@next/mdx": "^13",
-    "classnames": "^2",
-    "font-awesome": "^4",
-    "next": "^13",
-    "react": "^18",
-    "react-dom": "^18",
-    "rehype-highlight": "^6",
-    "remark-frontmatter": "^4"
+    "@mdx-js/loader": "3.1.1",
+    "@mdx-js/react": "3.1.1",
+    "@next/mdx": "16.5.3",
+    "classnames": "2.5.1",
+    "font-awesome": "4.7.0",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "rehype-highlight": "7.0.2",
+    "remark-frontmatter": "5.0.0"
   },
   "devDependencies": {
-    "@stylistic/eslint-plugin-js": "^1.7.2",
-    "@types/mdx": "^2",
-    "@types/node": "^20",
-    "@types/react": "^18",
-    "@types/react-dom": "^18",
-    "@typescript-eslint/eslint-plugin": "^7.7.0",
-    "eslint": "^8.0.1",
-    "eslint-config-standard-with-typescript": "^43.0.1",
-    "eslint-plugin-import": "^2.25.2",
-    "eslint-plugin-n": "^15.0.0 || ^16.0.0 ",
-    "eslint-plugin-promise": "^6.0.0",
-    "eslint-plugin-react": "^7.34.1",
-    "gh-pages": "^6",
-    "prettier": "^3",
-    "sass": "^1",
-    "typescript": "~5.1"
+    "@types/mdx": "2.0.14",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "eslint": "9.39.5",
+    "eslint-plugin-import": "2.32.0",
+    "eslint-plugin-n": "18.6.0",
+    "eslint-plugin-promise": "7.3.0",
+    "eslint-plugin-react": "7.37.5",
+    "gh-pages": "6.3.0",
+    "prettier": "3.10.3",
+    "sass": "2.3.0",
+    "typescript": "6.0.3",
+    "@eslint/js": "9.39.5",
+    "@stylistic/eslint-plugin": "6.1.2",
+    "typescript-eslint": "8.79.0",
+    "serve": "14.2.8"
   },
   "repository": {
     "type": "git",
@@ -55,5 +58,6 @@
   },
   "bugs": {
     "url": "https://github.com/kamaal111/kamaal111.github.io/issues"
-  }
+  },
+  "packageManager": "yarn@1.22.22"
 }

@@ -1,6 +1,4 @@
-/* eslint-disable no-underscore-dangle */
-/** @type {import('next').NextConfig} */
-
+import createMDX from '@next/mdx';
 import path from 'path';
 import fs from 'fs';
 import { fileURLToPath } from 'url';
@@ -16,14 +14,9 @@ const nextConfig = {
     includePaths: [path.join(__dirname, 'styles')],
   },
   exportPathMap,
-  assetPrefix: '/',
+  output: 'export',
   trailingSlash: true,
-  experimental: {
-    images: {
-      unoptimized: true,
-    },
-  },
-  webpack,
+  images: { unoptimized: true },
   pageExtensions: ['ts', 'tsx', 'md', 'mdx'],
 };
 
@@ -39,32 +32,23 @@ async function exportPathMap(_defaultPathMap) {
 
   const routes = {
     '/': { page: '/' },
+    '/projects': { page: '/projects' },
+    '/til': { page: '/til' },
+    '/cheat-sheet': { page: '/cheat-sheet' },
     '/privacyterms': { page: '/privacyterms' },
     '/contact': { page: '/contact' },
     ...parsedExtraRoutes,
   };
 
-  console.log('routes', routes);
   return routes;
 }
 
-function webpack(config, options) {
-  config.module.rules.push({
-    test: /\.mdx?$/,
-    use: [
-      options.defaultLoaders.babel,
-      {
-        loader: '@mdx-js/loader',
-        options: {
-          providerImportSource: '@mdx-js/react',
-          remarkPlugins: [remarkFrontmatter],
-          rehypePlugins: [rehypeHighlight],
-        },
-      },
-    ],
-  });
+const withMDX = createMDX({
+  extension: /\.mdx?$/,
+  options: {
+    remarkPlugins: [remarkFrontmatter],
+    rehypePlugins: [rehypeHighlight],
+  },
+});
 
-  return config;
-}
-
-export default nextConfig;
+export default withMDX(nextConfig);
