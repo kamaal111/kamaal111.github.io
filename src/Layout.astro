@@ -2,7 +2,7 @@
 import './styles/design-system.css';
 
 interface Props {
-  title: string;
+  title?: string;
   heading: string;
   description: string;
 }
@@ -17,7 +17,7 @@ const copyright = `© 2020–${new Date().getUTCFullYear()} Kamaal Farah`;
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title} · Kamaal Farah</title>
+    <title>{title ? `${title} · Kamaal Farah` : 'Kamaal Farah'}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
   </head>
