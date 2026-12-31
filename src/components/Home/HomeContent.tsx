@@ -81,7 +81,13 @@ function ProjectList({
     <>
       {' '}
       {projects.map(({ name, url, description, icon }) => (
-        <a className="project" key={url} href={url}>
+        <a
+          className="project"
+          key={url}
+          href={url}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
           <svg aria-hidden="true" viewBox="0 0 24 24">
             <path d={icon} />
           </svg>
