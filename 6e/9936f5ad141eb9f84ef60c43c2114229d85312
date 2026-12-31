@@ -1,0 +1,65 @@
+src/ProjectList.astro
+  s_38dff93b8971ee::t_e827bc68391f8d 23-56,61-67
+  s_38dff93b8971ee::t_00b8e9ccfb202b 57-60
+.gitignore
+  s_38dff93b8971ee::t_d8ef12b3d515a4 9
+src/styles/design-system.css
+  s_38dff93b8971ee::t_e827bc68391f8d 1-49,52-88,90-127
+  s_38dff93b8971ee::t_00b8e9ccfb202b 50-51
+  s_38dff93b8971ee::t_f9b07f5341c6a2 89
+package.json
+  s_38dff93b8971ee::t_d8ef12b3d515a4 26-28
+  s_38dff93b8971ee::t_9ddf243f97238f 35,37,45-46
+tests/site.test.ts
+  s_38dff93b8971ee::t_41625aa1d16f3e 12
+src/pages/contact.astro
+  s_38dff93b8971ee::t_e827bc68391f8d 11-13
+  s_38dff93b8971ee::t_f9b07f5341c6a2 6-10
+src/Layout.astro
+  s_38dff93b8971ee::t_f9b07f5341c6a2 6,10,30-33
+  s_38dff93b8971ee::t_e827bc68391f8d 2,24,36
+src/Contact.astro
+  s_38dff93b8971ee::t_41625aa1d16f3e 14
+  s_38dff93b8971ee::t_e827bc68391f8d 12
+src/pages/index.astro
+  s_38dff93b8971ee::t_f9b07f5341c6a2 11
+visual/playwright.config.ts
+  s_38dff93b8971ee::t_d8ef12b3d515a4 1-9
+.github/workflows/ci.yml
+  s_38dff93b8971ee::t_74338ffc8d706d 32-37
+  s_38dff93b8971ee::t_8acd3df8625ff2 31
+visual/run.sh
+  s_38dff93b8971ee::t_d8ef12b3d515a4 1-10
+tests/layout.test.ts
+  s_38dff93b8971ee::t_d8ef12b3d515a4 1-15
+src/pages/privacyterms.astro
+  s_38dff93b8971ee::t_87ef079de2566a 8
+  s_38dff93b8971ee::t_e827bc68391f8d 16,28
+  s_38dff93b8971ee::t_f9b07f5341c6a2 7,9-11
+visual/pages.visual.ts
+  s_38dff93b8971ee::t_e4dd7df13a321f 9
+  s_38dff93b8971ee::t_74338ffc8d706d 16-18,23-33
+  s_38dff93b8971ee::t_d8ef12b3d515a4 1-8,10-15,19-22,34-38
+stylelint.config.mjs
+  s_38dff93b8971ee::t_d8ef12b3d515a4 1-9
+README.md
+  s_38dff93b8971ee::t_12b84364895273 14-29
+pnpm-lock.yaml
+  s_38dff93b8971ee::t_03f43440e9c6ac 195-197,201-203,225-230,321-323,449-492,1083-1087,1492-1494,1634-1636,1658-1661,1799-1802,2115-2117,2125-2128,2133-2135,2274-2276,2281-2284,2644-2653,2658-2676,2845-2848,2906-2910,3117-3119,3376-3379,3503-3504,3649-3676,4090-4093,4418-4419,4649-4650,4663-4667,4812-4813,5225-5231,5236-5237,5243-5244,5384-5385,5390-5393,5764-5769,5772-5788,6059-6060,6124-6145,6323-6324,6547-6550
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6e9936f5ad141eb9f84ef60c43c2114229d85312",
+  "prompts": {},
+  "sessions": {
+    "s_38dff93b8971ee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2cbae-e22c-7071-8652-91e743d94f54",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Kamaal Farah <kamaal.f1@gmail.com>"
+    }
+  }
+}
