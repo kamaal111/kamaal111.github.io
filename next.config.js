@@ -32,8 +32,6 @@ async function exportPathMap(_defaultPathMap) {
 
   const routes = {
     '/': { page: '/' },
-    '/projects': { page: '/projects' },
-    '/til': { page: '/til' },
     '/cheat-sheet': { page: '/cheat-sheet' },
     '/privacyterms': { page: '/privacyterms' },
     '/contact': { page: '/contact' },
