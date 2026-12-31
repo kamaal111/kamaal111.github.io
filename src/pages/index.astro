@@ -1,5 +1,7 @@
 ---
+import ExternalLink from '../ExternalLink.astro';
 import Layout from '../Layout.astro';
+import { profiles } from '../profiles';
 import ProjectList from '../ProjectList.astro';
 import { work, tools } from '../projects';
 
@@ -22,15 +24,12 @@ const experience = today.getUTCFullYear() - 2019 - Number(today.getUTCMonth() < 
     building it.
   </p>
   <nav aria-label="Profiles">
-    <a href="https://github.com/kamaal111/">
-      GitHub <span aria-hidden="true">↗</span>
-    </a>
-    <a href="https://www.linkedin.com/in/kamaalfarah/">
-      LinkedIn <span aria-hidden="true">↗</span>
-    </a>
-    <a href="https://apps.apple.com/developer/kamaal-farah/id1502158009/">
-      App Store <span aria-hidden="true">↗</span>
-    </a>
+    {profiles.map(({ name, url }) => (
+      <ExternalLink href={url}>
+        {`${name} `}
+        <span aria-hidden="true">↗</span>
+      </ExternalLink>
+    ))}
   </nav>
   <h2>Things I’ve built</h2>
   <ProjectList projects={work} />
