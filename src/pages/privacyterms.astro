@@ -1,0 +1,28 @@
+---
+import { privacy, termsAndCondition } from '../appContent';
+import Contact from '../Contact.astro';
+import Layout from '../Layout.astro';
+---
+
+<Layout title="Privacy & terms" description="Privacy policy and terms and conditions for Kamaal Farah’s apps.">
+  <article>
+    {[privacy, termsAndCondition].map(policy => (
+      <section>
+        <h2>{policy.title}</h2>
+        {policy === termsAndCondition && <h3>Last updated: February 14th 2022</h3>}
+        {policy.description.map(text => (
+          <p>{text}</p>
+        ))}
+        {policy.content.map(({ header, content }) => (
+          <>
+            <h3>{header}</h3>
+            {content.map(text => (
+              <p>{text}</p>
+            ))}
+          </>
+        ))}
+        <Contact from={policy.title} />
+      </section>
+    ))}
+  </article>
+</Layout>

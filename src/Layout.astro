@@ -1,0 +1,42 @@
+---
+import './styles/global.css';
+
+interface Props {
+  title: string;
+  description: string;
+}
+
+const { title, description } = Astro.props;
+const home = Astro.url.pathname === '/';
+const copyright = `© 2020–${new Date().getUTCFullYear()} Kamaal Farah`;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title} · Kamaal Farah</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+  </head>
+  <body class={home ? 'portfolio' : 'page'}>
+    <a class="skip" href="#main">
+      Skip to main content
+    </a>
+    <header>{home ? <span lang="ko">안녕하세요 👋</span> : <a href="/">Kamaal Farah</a>}</header>
+    <main id="main" tabindex="-1">
+      <slot />
+    </main>
+    <footer>
+      {home ? (
+        <>
+          {copyright}
+          <a href="/privacyterms/">Privacy &amp; terms</a>
+        </>
+      ) : (
+        <p>{copyright}</p>
+      )}
+    </footer>
+  </body>
+</html>
