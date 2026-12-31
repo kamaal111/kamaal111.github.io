@@ -1,0 +1,72 @@
+src/ProjectList.astro
+  s_dcf5514a47652d::t_a59ff979f96b81 1-2,6
+  s_dcf5514a47652d::t_b3c8cde8c1e47b 9,17-19
+  s_dcf5514a47652d::t_fa137f19704709 3-5,7-8,10-16,20-21
+package.json
+  s_dcf5514a47652d::t_fa7b7c99f3ca42 4-5,18-26,29,32-33,35-40,45
+  s_dcf5514a47652d::t_fa137f19704709 6-9,11-14,16,34,42-43
+  s_dcf5514a47652d::t_75b3f01245c9a7 17
+src/styles/global.css
+  s_dcf5514a47652d::t_fa137f19704709 1-5,7-11,193,195,198-199
+  s_dcf5514a47652d::t_b3c8cde8c1e47b 6,12-192,194,196-197
+.oxfmtrc.json
+  s_dcf5514a47652d::t_fa137f19704709 1
+src/pages/privacyterms.astro
+  s_dcf5514a47652d::t_874a08f7fc87eb 1-2,5,7,28
+  s_dcf5514a47652d::t_fa137f19704709 6,8-11,13-23,25-27
+  s_dcf5514a47652d::t_b3c8cde8c1e47b 3-4,12,24
+.github/workflows/ci.yml
+  s_dcf5514a47652d::t_fa137f19704709 27-29,35,54,59
+tests/site.test.ts
+  s_dcf5514a47652d::t_fa137f19704709 1-41
+src/Contact.astro
+  s_dcf5514a47652d::t_b3c8cde8c1e47b 1-14
+public/.well-known/apple-app-site-association
+  s_dcf5514a47652d::t_874a08f7fc87eb 1-38
+.gitignore
+  s_dcf5514a47652d::t_874a08f7fc87eb 1-4,7
+tsconfig.json
+  s_dcf5514a47652d::t_fa137f19704709 1
+README.md
+  s_dcf5514a47652d::t_fa137f19704709 1,3,5-9,11-13
+src/Layout.astro
+  s_dcf5514a47652d::t_874a08f7fc87eb 1-2,10,12-13,40
+  s_dcf5514a47652d::t_fa137f19704709 3-7,11,14-20,22-24,26-29,38-39
+  s_dcf5514a47652d::t_b3c8cde8c1e47b 8-9,21,25,30-37
+src/pages/contact.astro
+  s_dcf5514a47652d::t_fa137f19704709 5
+  s_dcf5514a47652d::t_874a08f7fc87eb 1-2,4,6,8
+  s_dcf5514a47652d::t_b3c8cde8c1e47b 3,7
+astro.config.ts
+  s_dcf5514a47652d::t_fa137f19704709 1-2
+src/appContent.ts
+  s_dcf5514a47652d::t_af15d640236b79 102
+  s_dcf5514a47652d::t_fa137f19704709 6-7,20-21,29-31,65-66,77-78,86-87,94,100
+src/pages/index.astro
+  s_dcf5514a47652d::t_b3c8cde8c1e47b 5-6,11,13-27,29-41
+  s_dcf5514a47652d::t_fa137f19704709 3,8-10,12,28
+  s_dcf5514a47652d::t_a59ff979f96b81 1-2,4,7,42
+src/projects.ts
+  s_dcf5514a47652d::t_fa137f19704709 5,11,17,32,38,44,50,56
+  s_dcf5514a47652d::t_874a08f7fc87eb 1-4,6-10,12-16,18-31,33-37,39-43,45-49,51-55,57-59
+mise.toml
+  s_dcf5514a47652d::t_fa7b7c99f3ca42 1-3
+pnpm-lock.yaml
+  s_dcf5514a47652d::t_e8b160feeb4266 1-4344
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "827628fb5c6b4235dfb084c771be35c58358934e",
+  "prompts": {},
+  "sessions": {
+    "s_dcf5514a47652d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2cb9a-44d3-7bd0-9087-7f31f342c8fb",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Kamaal Farah <kamaal.f1@gmail.com>"
+    }
+  }
+}
