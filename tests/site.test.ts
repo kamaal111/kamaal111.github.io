@@ -43,3 +43,14 @@ test('Pages includes the custom domain and Apple universal links', () => {
 test.each(['archive', 'cheat-sheet', 'content', 'cheat-sheets'])('excludes %s', path => {
   expect(fs.existsSync('dist/' + path)).toBe(false);
 });
+
+test('external links open in a new tab', () => {
+  const page = JSDOM.fragment(fs.readFileSync('dist/index.html', 'utf8'));
+  const links = page.querySelectorAll<HTMLAnchorElement>('a[href^="https://"]');
+  expect(links.length).toBeGreaterThan(0);
+
+  for (const link of links) {
+    expect(link.target).toBe('_blank');
+    expect([...link.relList]).toEqual(expect.arrayContaining(['noopener', 'noreferrer']));
+  }
+});
