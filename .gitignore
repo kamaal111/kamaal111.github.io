@@ -6,3 +6,4 @@ coverage/
 *.pem
 .env*
 *.tsbuildinfo
+test-results/

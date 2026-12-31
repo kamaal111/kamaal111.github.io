@@ -23,14 +23,18 @@
     "lint": "oxlint",
     "typecheck": "astro check",
     "test": "vitest run",
-    "check:site": "pnpm fmt:check && pnpm lint && pnpm typecheck && pnpm build && pnpm test"
+    "check:site": "pnpm fmt:check && pnpm lint && pnpm lint:styles && pnpm typecheck && pnpm build && pnpm test && pnpm test:visual",
+    "lint:styles": "stylelint \"src/**/*.{css,astro}\"",
+    "test:visual": "sh visual/run.sh"
   },
   "dependencies": {
     "astro": "^7.5.4"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
+    "@astrojs/compiler": "^4.0.0",
     "@kamaal111/kamaal-quality-config": "0.15.0",
+    "@playwright/test": "^1.66.1",
     "@types/jsdom": "^30.0.0",
     "@types/node": "^26.6.12",
     "axe-core": "^4.14.1",
@@ -38,6 +42,8 @@
     "oxfmt": "^0.85.0",
     "oxlint": "^1.100.0",
     "oxlint-tsgolint": "^7.1.2000",
+    "postcss-html": "^2.0.1",
+    "stylelint": "^18.3.0",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
   },

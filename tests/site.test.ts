@@ -9,6 +9,7 @@ test.each(['/', '/contact/', '/privacyterms/'])('%s is static and accessible', a
 
   try {
     const { document } = window;
+    expect(document.querySelectorAll('main h1')).toHaveLength(1);
     expect(document.querySelector('link[rel=canonical]')?.getAttribute('href')).toBe('https://kamaal.io' + route);
     expect(document.querySelector('script')).toBeNull();
     expect(document.querySelector('a')?.hash).toBe('#main');

@@ -4,12 +4,16 @@ import Contact from '../Contact.astro';
 import Layout from '../Layout.astro';
 ---
 
-<Layout title="Privacy & terms" description="Privacy policy and terms and conditions for Kamaal Farah’s apps.">
+<Layout
+  heading="Privacy & terms"
+  title="Privacy & terms"
+  description="Privacy policy and terms and conditions for Kamaal Farah’s apps."
+>
   <article>
     {[privacy, termsAndCondition].map(policy => (
       <section>
         <h2>{policy.title}</h2>
-        {policy === termsAndCondition && <h3>Last updated: February 14th 2022</h3>}
+        {policy === termsAndCondition && <p>Last updated: February 14th 2022</p>}
         {policy.description.map(text => (
           <p>{text}</p>
         ))}
@@ -21,6 +25,7 @@ import Layout from '../Layout.astro';
             ))}
           </>
         ))}
+        <h3>Contact me</h3>
         <Contact from={policy.title} />
       </section>
     ))}

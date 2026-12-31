@@ -20,3 +20,48 @@ interface Props {
     </span>
   </a>
 ))}
+
+<style>
+  .project {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 18px;
+    align-items: center;
+    padding: 19px 0;
+    border-top: 1px solid var(--line);
+    font-size: 15px;
+    color: var(--copy);
+    strong {
+      overflow-wrap: anywhere;
+      display: block;
+      font-size: 18px;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+    }
+    svg {
+      width: 46px;
+      height: 46px;
+      padding: 10px;
+      stroke: var(--green);
+      stroke-width: 1.65;
+      stroke-linejoin: round;
+      stroke-linecap: round;
+      fill: none;
+      background: var(--wash);
+      border-radius: 14px;
+    }
+    .arrow {
+      font-size: 21px;
+    }
+  }
+  .project:hover strong,
+  .project:hover .arrow {
+    color: var(--green);
+  }
+  @media (max-width: 480px) {
+    .project {
+      gap: 12px;
+      align-items: start;
+    }
+  }
+</style>

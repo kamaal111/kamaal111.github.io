@@ -9,41 +9,7 @@ a {
   position: absolute;
   clip-path: inset(50%);
 }
-.page {
-  color-scheme: light dark;
-  margin-inline: 0;
-  font-family: Avenir, Helvetica, Arial, sans-serif;
-  color: light-dark(#2c3e50, #f2fafa);
-  background: light-dark(white, black);
-  header {
-    display: flex;
-    margin: 16px 50px;
-    font-size: 20px;
-    font-weight: 600;
-    text-transform: uppercase;
-  }
-  main {
-    margin: 0 50px;
-    padding-bottom: 40px;
-  }
-  main a {
-    font-weight: bold;
-  }
-  a:hover {
-    color: light-dark(#2dd551, #6dff38);
-    text-decoration: underline;
-    transition: color 0.25s ease-in;
-  }
-  footer {
-    position: fixed;
-    bottom: 0;
-    width: 100%;
-    display: flex;
-    justify-content: center;
-    background: inherit;
-  }
-}
-html:has(.portfolio) {
+:root {
   background: var(--paper);
   color-scheme: light dark;
   --paper: light-dark(#fafaf6, #151916);
@@ -54,12 +20,7 @@ html:has(.portfolio) {
   --wash: light-dark(#e8efe7, #24372d);
 }
 
-.portfolio {
-  &,
-  * {
-    background: transparent;
-    color: inherit;
-  }
+body {
   margin: auto;
   max-width: 748px;
   padding: clamp(32px, 6vw, 72px) 24px 36px;
@@ -86,9 +47,19 @@ html:has(.portfolio) {
     outline: 2px solid var(--green);
     outline-offset: 3px;
   }
-  main {
-    margin: 0;
-    padding: 0;
+  main > article,
+  main > section {
+    padding-bottom: 40px;
+  }
+  p a {
+    color: var(--green);
+    font-weight: 600;
+    overflow-wrap: anywhere;
+  }
+  h3 {
+    font-size: 20px;
+    letter-spacing: -0.025em;
+    margin: 32px 0 8px;
   }
   h1 {
     font-size: clamp(35px, 8vw, 66px);
@@ -98,9 +69,7 @@ html:has(.portfolio) {
   }
   h1 span,
   nav,
-  a:hover,
-  a:hover strong,
-  a:hover .arrow {
+  a:hover {
     color: var(--green);
   }
   p {
@@ -111,15 +80,14 @@ html:has(.portfolio) {
     letter-spacing: -0.012em;
   }
   nav {
+    flex-wrap: wrap;
     gap: 24px;
     font-weight: 600;
     margin-top: 24px;
     font-size: 15px;
   }
-  a:hover {
-    animation: none;
-    text-decoration: none;
-  }
+  p a,
+  header a:hover,
   nav a:hover,
   footer a:hover {
     text-decoration: underline;
@@ -130,39 +98,7 @@ html:has(.portfolio) {
     letter-spacing: -0.04em;
     margin: 54px 0 8px;
   }
-  .project {
-    display: grid;
-    grid-template-columns: auto 1fr auto;
-    gap: 18px;
-    align-items: center;
-    padding: 19px 0;
-    border-top: 1px solid var(--line);
-    font-size: 15px;
-    color: var(--copy);
-    strong {
-      display: block;
-      font-size: 18px;
-      letter-spacing: -0.025em;
-      color: var(--ink);
-    }
-    svg {
-      width: 46px;
-      height: 46px;
-      padding: 10px;
-      stroke: var(--green);
-      stroke-width: 1.65;
-      stroke-linejoin: round;
-      stroke-linecap: round;
-      fill: none;
-      background: var(--wash);
-      border-radius: 14px;
-    }
-    .arrow {
-      font-size: 21px;
-    }
-  }
   footer {
-    position: static;
     color: var(--copy);
     border-top: 1px solid var(--line);
     padding-top: 24px;
@@ -174,10 +110,6 @@ html:has(.portfolio) {
       gap: 16px;
       font-size: 14px;
     }
-    .project {
-      gap: 12px;
-      align-items: start;
-    }
     footer {
       font-size: 12px;
       flex-wrap: wrap;
@@ -186,14 +118,10 @@ html:has(.portfolio) {
   }
 }
 
-.portfolio summary {
+summary {
   border-top: 1px solid var(--line);
   padding: 18px 0;
   color: var(--green);
   font-weight: 600;
   cursor: pointer;
-}
-
-.portfolio .project strong {
-  overflow-wrap: anywhere;
 }

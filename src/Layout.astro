@@ -1,12 +1,13 @@
 ---
-import './styles/global.css';
+import './styles/design-system.css';
 
 interface Props {
   title: string;
+  heading: string;
   description: string;
 }
 
-const { title, description } = Astro.props;
+const { title, heading, description } = Astro.props;
 const home = Astro.url.pathname === '/';
 const copyright = `© 2020–${new Date().getUTCFullYear()} Kamaal Farah`;
 ---
@@ -20,14 +21,18 @@ const copyright = `© 2020–${new Date().getUTCFullYear()} Kamaal Farah`;
     <meta name="description" content={description} />
     <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
   </head>
-  <body class={home ? 'portfolio' : 'page'}>
+  <body>
     <a class="skip" href="#main">
       Skip to main content
     </a>
     <header>{home ? <span lang="ko">안녕하세요 👋</span> : <a href="/">Kamaal Farah</a>}</header>
     <main id="main" tabindex="-1">
+      <h1>
+        {heading}
+        <span>.</span>
+      </h1>
       <slot />
     </main>
-    <footer>{home ? copyright : <p>{copyright}</p>}</footer>
+    <footer>{copyright}</footer>
   </body>
 </html>
