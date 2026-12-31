@@ -1,0 +1,86 @@
+mise.toml
+  s_dcf5514a47652d::t_fa7b7c99f3ca42 1-3
+oxfmt.config.ts
+  s_dcf5514a47652d::t_d345a58870edf5 1-7
+tsconfig.json
+  s_dcf5514a47652d::t_fa137f19704709 1
+package.json
+  s_dcf5514a47652d::t_fa7b7c99f3ca42 4-5,18-26,29,32,34,36-39,41-42,47
+  s_dcf5514a47652d::t_fa137f19704709 6-9,11-14,16,35,44-45
+  s_dcf5514a47652d::t_183f2cc42dbbf7 33
+  s_dcf5514a47652d::t_c4707bbf198b84 40
+  s_dcf5514a47652d::t_75b3f01245c9a7 17
+README.md
+  s_dcf5514a47652d::t_fa137f19704709 1,3,5-9,11-13
+src/projects.ts
+  s_dcf5514a47652d::t_874a08f7fc87eb 1,28
+  s_dcf5514a47652d::t_fa137f19704709 5,11,17,32,38,44,50,56
+src/pages/index.astro
+  s_dcf5514a47652d::t_14735be40a1f71 4
+  s_dcf5514a47652d::t_a59ff979f96b81 1-3,8,43
+  s_dcf5514a47652d::t_46a4ff685413fc 5
+  s_dcf5514a47652d::t_b3c8cde8c1e47b 6-7,12,14-28,30-42
+  s_dcf5514a47652d::t_fa137f19704709 9-11,13,29
+.github/workflows/ci.yml
+  s_dcf5514a47652d::t_fa137f19704709 27-29,35,54,59
+src/Contact.astro
+  s_dcf5514a47652d::t_b3c8cde8c1e47b 1-2,5,7,9-15
+oxlint.config.ts
+  s_dcf5514a47652d::t_d345a58870edf5 1
+src/pages/contact.astro
+  s_dcf5514a47652d::t_14735be40a1f71 3
+  s_dcf5514a47652d::t_b3c8cde8c1e47b 2,7
+  s_dcf5514a47652d::t_874a08f7fc87eb 6,8
+  s_dcf5514a47652d::t_fa137f19704709 5
+pnpm-lock.yaml
+  s_dcf5514a47652d::t_e8b160feeb4266 1-6341
+src/styles/global.css
+  s_dcf5514a47652d::t_fa137f19704709 1-5,7-11
+  s_dcf5514a47652d::t_b3c8cde8c1e47b 6,12-45,47
+public/.well-known/apple-app-site-association
+  s_dcf5514a47652d::t_874a08f7fc87eb 1-36,38
+astro.config.ts
+  s_dcf5514a47652d::t_14735be40a1f71 2
+  s_dcf5514a47652d::t_fa137f19704709 1,3
+.gitignore
+  s_dcf5514a47652d::t_874a08f7fc87eb 1-4,7
+tests/site.test.ts
+  s_dcf5514a47652d::t_14735be40a1f71 1-2,5,8-9,25-27,41,43
+  s_dcf5514a47652d::t_fa137f19704709 3-4,6-7,10-24,28-35,37,39-40,42,44
+src/appContent.ts
+  s_dcf5514a47652d::t_fa137f19704709 6-7,20-21,29-31,71-72,83-84,92-93,100,106
+  s_dcf5514a47652d::t_14735be40a1f71 33,35,43,48,51,55
+  s_dcf5514a47652d::t_af15d640236b79 109
+src/ProjectList.astro
+  s_dcf5514a47652d::t_6479db4d543aa7 10
+  s_dcf5514a47652d::t_fa137f19704709 5,9,11-17,21-22
+  s_dcf5514a47652d::t_b3c8cde8c1e47b 18-20
+  s_dcf5514a47652d::t_a59ff979f96b81 1-2,7
+src/pages/privacyterms.astro
+  s_dcf5514a47652d::t_46a4ff685413fc 2
+  s_dcf5514a47652d::t_14735be40a1f71 4
+  s_dcf5514a47652d::t_fa137f19704709 8-11,13-23,25-27
+  s_dcf5514a47652d::t_b3c8cde8c1e47b 12,24
+  s_dcf5514a47652d::t_874a08f7fc87eb 7,28
+  s_dcf5514a47652d::t_fc64e8eb252043 3
+src/Layout.astro
+  s_dcf5514a47652d::t_b3c8cde8c1e47b 10-11,23,27,32-39
+  s_dcf5514a47652d::t_874a08f7fc87eb 1-2,12,14-15,42
+  s_dcf5514a47652d::t_fa137f19704709 4-7,9,16-22,24-26,28-30,41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "286e7ecc06746c35fe8d6005769ea19d7aebdfd4",
+  "prompts": {},
+  "sessions": {
+    "s_dcf5514a47652d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2cb9a-44d3-7bd0-9087-7f31f342c8fb",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": null
+    }
+  }
+}
