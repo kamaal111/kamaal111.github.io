@@ -1,0 +1,19 @@
+src/components/Home/HomeContent.tsx
+  s_6e21b42bc6e52d::t_32bddf8dd75b6a 84-90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "cbe780e0f457c8bee1cc3beb884cc3ad2a8fb726",
+  "prompts": {},
+  "sessions": {
+    "s_6e21b42bc6e52d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2cb98-5038-7b22-8726-8e70de21e72d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Kamaal Farah <kamaal.f1@gmail.com>"
+    }
+  }
+}
