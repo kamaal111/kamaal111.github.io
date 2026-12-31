@@ -1,0 +1,49 @@
+scripts/deploy/prepare.js
+  s_f8bec5914ca28b::t_bb7f5616256904 11
+src/pages/index.tsx
+  s_f8bec5914ca28b::t_964e1aa5806dc9 12-15
+  s_f8bec5914ca28b::t_bb7f5616256904 2,5,7,9-11,16,18
+src/pages/_app.tsx
+  s_f8bec5914ca28b::t_964e1aa5806dc9 5
+src/components/Header.tsx
+  s_f8bec5914ca28b::t_bb7f5616256904 1,6,8,12
+  s_f8bec5914ca28b::t_964e1aa5806dc9 9-11
+src/pages/_document.tsx
+  s_f8bec5914ca28b::t_bb7f5616256904 1-7,11-14,18,23-25
+  s_f8bec5914ca28b::t_964e1aa5806dc9 8-10,15-17,19-22
+src/config.ts
+  s_f8bec5914ca28b::t_bb7f5616256904 36
+styles/portfolio.scss
+  s_f8bec5914ca28b::t_964e1aa5806dc9 1-178
+  s_f8bec5914ca28b::t_485996f0824699 179-190
+src/components/Home/HomeContent.tsx
+  s_f8bec5914ca28b::t_bb7b2f9998bb41 165-166
+  s_f8bec5914ca28b::t_5bca6fde50795e 167
+  s_f8bec5914ca28b::t_964e1aa5806dc9 10-12,17-19,24-26,32-33,117-123,130-134,144-148,157-164,168-173,175-179,189
+  s_f8bec5914ca28b::t_bb7f5616256904 5-9,13-16,20-23,27-31,34,98-116,124,129,135,137-143,149-156,174,180-181,187,191-193
+  s_f8bec5914ca28b::t_90b7531c3035e7 4,188,190
+  s_f8bec5914ca28b::t_485996f0824699 36-72,74-78,80-97,182-186
+  s_f8bec5914ca28b::t_bb02e97d61c957 136
+src/components/Footer.tsx
+  s_f8bec5914ca28b::t_90b7531c3035e7 5-16,19-20
+.kamaal/hashes.json
+  s_f8bec5914ca28b::t_bb7f5616256904 2-3
+.kamaal/routing.json
+  s_f8bec5914ca28b::t_bb7f5616256904 36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e2f8d759b37a79d801b34cd4ce9292c9908021be",
+  "prompts": {},
+  "sessions": {
+    "s_f8bec5914ca28b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2cb62-6176-77e2-abc2-efe95bc6a1cd",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Kamaal Farah <kamaal.f1@gmail.com>"
+    }
+  }
+}
