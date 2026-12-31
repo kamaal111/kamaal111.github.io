@@ -1,63 +1,48 @@
 {
   "name": "kamaal111.github.io",
   "version": "1.0.0",
-  "private": false,
-  "homepage": "kamaal.io",
-  "type": "module",
-  "main": "src/pages/index.jsx",
-  "description": "",
-  "author": "Kamaal Farah <kamaal111>",
+  "private": true,
+  "description": "Kamaal Farah’s portfolio",
+  "homepage": "https://kamaal.io",
+  "bugs": {
+    "url": "https://github.com/kamaal111/kamaal111.github.io/issues"
+  },
   "license": "MIT",
-  "scripts": {
-    "dev": "yarn build:metadata && next dev --webpack",
-    "build": "yarn build:metadata && next build --webpack && node scripts/deploy/prepare.js",
-    "start": "serve out -l 8080",
-    "lint": "eslint src",
-    "deploy": "sh scripts/deploy/run.sh",
-    "build:metadata": "node scripts/metadata.js",
-    "typecheck": "next typegen && tsc --noEmit",
-    "check:site": "yarn lint && yarn typecheck && yarn build"
-  },
-  "engines": {
-    "node": "26.x"
-  },
-  "dependencies": {
-    "@mdx-js/loader": "3.1.1",
-    "@mdx-js/react": "3.1.1",
-    "@next/mdx": "16.5.3",
-    "classnames": "2.5.1",
-    "font-awesome": "4.7.0",
-    "next": "16.5.3",
-    "react": "19.3.1",
-    "react-dom": "19.3.1",
-    "rehype-highlight": "7.0.2",
-    "remark-frontmatter": "5.0.0"
-  },
-  "devDependencies": {
-    "@types/mdx": "2.0.14",
-    "@types/node": "26.6.12",
-    "@types/react": "19.3.4",
-    "@types/react-dom": "19.3.0",
-    "eslint": "9.39.5",
-    "eslint-plugin-import": "2.32.0",
-    "eslint-plugin-n": "18.6.0",
-    "eslint-plugin-promise": "7.3.0",
-    "eslint-plugin-react": "7.37.5",
-    "gh-pages": "6.3.0",
-    "prettier": "3.10.3",
-    "sass": "2.3.0",
-    "typescript": "6.0.3",
-    "@eslint/js": "9.39.5",
-    "@stylistic/eslint-plugin": "6.1.2",
-    "typescript-eslint": "8.79.0",
-    "serve": "14.2.8"
-  },
+  "author": "Kamaal Farah <kamaal111>",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/kamaal111/kamaal111.github.io.git"
   },
-  "bugs": {
-    "url": "https://github.com/kamaal111/kamaal111.github.io/issues"
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "fmt": "oxfmt",
+    "fmt:check": "oxfmt --check",
+    "lint": "oxlint",
+    "typecheck": "astro check",
+    "test": "vitest run",
+    "check:site": "pnpm fmt:check && pnpm lint && pnpm typecheck && pnpm build && pnpm test"
   },
-  "packageManager": "yarn@1.22.22"
+  "dependencies": {
+    "astro": "^7.5.4"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@kamaal111/kamaal-quality-config": "0.15.0",
+    "@types/jsdom": "^30.0.0",
+    "@types/node": "^26.6.12",
+    "axe-core": "^4.14.1",
+    "jsdom": "^31.3.0",
+    "oxfmt": "^0.85.0",
+    "oxlint": "^1.100.0",
+    "oxlint-tsgolint": "^7.1.2000",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": "26.x"
+  },
+  "packageManager": "pnpm@12.31.0"
 }

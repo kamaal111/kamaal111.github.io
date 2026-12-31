@@ -1,0 +1,43 @@
+---
+import Layout from '../Layout.astro';
+import ProjectList from '../ProjectList.astro';
+import { work, tools } from '../projects';
+
+const today = new Date();
+const experience = today.getUTCFullYear() - 2019 - Number(today.getUTCMonth() < 10);
+---
+
+<Layout
+  title="Senior Software Engineer"
+  description="I build products end to end, native apps for iPhone and Mac, and tools for working with coding agents."
+>
+  <h1>
+    I’m Kamaal Farah<span>.</span>
+  </h1>
+  <p>
+    I’m a senior software engineer with {experience}+ years of experience building products end to end. At work, I
+    maintain systems that span many microservices and build features across the stack, from backend services to the
+    interfaces people use.
+  </p>
+  <p>
+    I love building native apps for iPhone and Mac. I work with coding agents from the start, and when I catch myself
+    explaining something twice, I turn it into a skill.
+  </p>
+  <nav aria-label="Profiles">
+    <a href="https://github.com/kamaal111/">
+      GitHub <span aria-hidden="true">↗</span>
+    </a>
+    <a href="https://www.linkedin.com/in/kamaalfarah/">
+      LinkedIn <span aria-hidden="true">↗</span>
+    </a>
+    <a href="https://apps.apple.com/developer/kamaal-farah/id1502158009/">
+      App Store <span aria-hidden="true">↗</span>
+    </a>
+  </nav>
+  <h2>Things I’ve built</h2>
+  <ProjectList projects={work} />
+  <details>
+    <summary>More developer tools ({tools.length})</summary>
+    <ProjectList projects={tools} />
+  </details>
+</Layout>

@@ -24,15 +24,15 @@ jobs:
         with:
           node-version-file: .nvmrc
 
-      - run: npm install --global yarn@1.22.22
-      - run: yarn install --frozen-lockfile
-      - run: yarn check:site
+      - run: npm install --global pnpm@12.31.0
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm check:site
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         with:
           name: site
-          path: out/
+          path: dist/
           include-hidden-files: true
           if-no-files-found: error
 
@@ -51,9 +51,9 @@ jobs:
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: site
-          path: out
+          path: dist
 
       - uses: JamesIves/github-pages-deploy-action@fa24774553152dd7873cd16ebd8d959b010c5445 # v4.9.0
         with:
           branch: gh-pages
-          folder: out
+          folder: dist
