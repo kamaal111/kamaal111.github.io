@@ -1,0 +1,26 @@
+src/ExternalLink.astro
+  s_7078cf44d2f297::t_a3d6416b017cb3 1-10
+src/ProjectList.astro
+  s_7078cf44d2f297::t_a3d6416b017cb3 2,11,22
+tests/site.test.ts
+  s_7078cf44d2f297::t_a3d6416b017cb3 46-50,52,54-56
+  s_7078cf44d2f297::t_48eadf984cde65 51,53
+src/pages/index.astro
+  s_7078cf44d2f297::t_a3d6416b017cb3 2,26,28-29,31-32,34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "27d2c39baf872c5ba10ed53eb52fab28a99bcf58",
+  "prompts": {},
+  "sessions": {
+    "s_7078cf44d2f297": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2cbfe-94ac-7792-ae6a-fb6f1ca936b6",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Kamaal Farah <kamaal.f1@gmail.com>"
+    }
+  }
+}
