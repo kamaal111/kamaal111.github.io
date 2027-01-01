@@ -1,0 +1,19 @@
+src/pages/index.astro
+  s_a0dd8ed8675b85::t_9d4874af6c2c98 17-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "48ab94d78a160ebc281467c6d5998af19b16722d",
+  "prompts": {},
+  "sessions": {
+    "s_a0dd8ed8675b85": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2d2dc-b434-7a03-9386-6eb10f352866",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": null
+    }
+  }
+}
