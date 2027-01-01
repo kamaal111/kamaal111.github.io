@@ -1,0 +1,19 @@
+src/pages/index.astro
+  s_a0dd8ed8675b85::t_3d1fab1f146025 17-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a33ae1d71409320e66ce760871760ef5c178914e",
+  "prompts": {},
+  "sessions": {
+    "s_a0dd8ed8675b85": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2d2dc-b434-7a03-9386-6eb10f352866",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Kamaal Farah <kamaal.f1@gmail.com>"
+    }
+  }
+}
